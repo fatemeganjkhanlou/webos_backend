@@ -10,6 +10,7 @@ from app.main import app
 USER = {"username": "tester", "password": "test12345"}
 
 
+# هر تست یک پایگاه داده‌ی موقت و خالی دارد
 @pytest.fixture
 def client():
     engine = create_engine("sqlite://", connect_args={"check_same_thread": False},
