@@ -16,6 +16,7 @@ class Login(BaseModel):
     password: str
 
 
+# ورود کاربر و دادن توکن
 @router.post("/login")
 def login(body: Login, db: Session = Depends(get_db)):
     user = db.scalar(select(User).where(User.username == body.username))

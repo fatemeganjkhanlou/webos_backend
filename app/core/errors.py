@@ -6,6 +6,7 @@ from starlette.exceptions import HTTPException
 from app.core.responses import fail
 
 
+# تبدیل خطاها به شکل یکسان پاسخ
 def register_error_handlers(app: FastAPI):
     @app.exception_handler(HTTPException)
     async def http_error(request: Request, exc: HTTPException):

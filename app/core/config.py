@@ -1,6 +1,7 @@
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
+# تنظیمات برنامه، مقدارهای محرمانه از فایل محیطی خوانده می‌شوند
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env")
 
